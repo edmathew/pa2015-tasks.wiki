@@ -8,7 +8,8 @@ O **Task Plugin** permite efectuar a extensão da sua funcionalidade. Para tal d
 
 
 ***
-
+![pidesco.tasks](https://www.dropbox.com/s/jnvstozek4ysdjy/ss_pidesco_task.png?dl=1)
+***
 ## Codificação Task
 
 Uma tarefa é caracterizada por : **_#TYPE,PRIORITY (MSG)_**
@@ -21,7 +22,7 @@ Uma tarefa é caracterizada por : **_#TYPE,PRIORITY (MSG)_**
 
 _Atenção : Todos os campos são obrigatórios_
 
-Exemplo : 
+### :white_check_mark: Exemplo
 
 ```Java
    /*
@@ -43,5 +44,3 @@ public class Application implements IApplication {
 		}
 	}
 ```
-
-[TODO : IMAGEM EXEMPLO TABELA COM TAREFAS]
