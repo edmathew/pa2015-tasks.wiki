@@ -1,0 +1,64 @@
+# tasks.type
+
+Allow that a component to add directly new type [#TYPE] de tarefas. The [encode](https://github.com/edmathew/pa2015-tasks/wiki/Task-Plugin-%5BEN%5D#task-encode) don't change. Can also define a icon associated with the type of task that was created.
+
+***
+
+
+## ITaskType
+
+```Java
+package pa.iscde.tasks.extensibility;
+
+import java.io.InputStream;
+
+/**
+ * Represents a Task Type that can be used by Tasks.
+ **
+ */
+public interface ITaskType {
+
+	/**
+	 * A display representation of the TaskType. This is the name that will be
+	 * showed in the Type Cell.
+	 * 
+	 * @return String
+	 */
+	public String getType();
+
+	/**
+	 * A Stream that contains a icon image for the Type.
+	 * 
+	 * @return InputStream
+	 */
+	public InputStream getIconStream();
+}
+```
+
+
+***
+## :white_check_mark:   Sample
+```Java
+import java.io.InputStream;
+
+import pa.iscde.tasks.extensibility.ITaskType;
+
+public class TestTask implements ITaskType {
+
+	@Override
+	public String getType() {
+		return "TEST";
+	}
+
+	@Override
+	public InputStream getIconStream() {
+		//Get path to image
+		String path = "/icon/icon.png";
+		InputStream istream = getClass().getResourceAsStream(path);
+		return istream;
+	}
+
+}
+```
+
+:warning: _If InputStream is null, the Task Plugin will use the default icon._
