@@ -1,6 +1,6 @@
 # tasks.provider
 
-Allow that a component to add directly task. Should work with [tasks.type](https://github.com/edmathew/pa2015-tasks/wiki/Ponto-de-Extens%C3%A3o-:-tasks.type#taskstype) to gain more control over the task. The client can also define the action to be perform when a ClickEvent is raise in [PIDESCO](https://github.com/andre-santos-pt/pidesco).
+Allow that a component to add directly task. Should work with [tasks.type](https://github.com/edmathew/pa2015-tasks/wiki/Extension-Point-:-task.type-%5BEN%5D#taskstype) to gain more control over the task. The client can also define the action to be perform when a ClickEvent is raise in [PIDESCO](https://github.com/andre-santos-pt/pidesco).
 
 ***
 
