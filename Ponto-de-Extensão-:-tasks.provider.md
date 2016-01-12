@@ -37,20 +37,20 @@ package pa.iscde.tasks.extensibility;
 
 import java.util.List;
 
-import pt.iscte.pidesco.javaeditor.service.JavaEditorServices;
-
 public interface ITaskProvider {
+	
+	public String getProviderName();
 	
 	public List<ITask> getTasks(); 
 	
-	public void performAction(JavaEditorServices jes, ITask task);
+	public void performAction(ITask task);
+	
 }
 ```
 
 ***
 ## :white_check_mark:   Exemplo de implementação
 ```Java
-import java.io.File;
 import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.List;
@@ -76,7 +76,7 @@ public class TestProvider implements ITaskProvider {
 				public String getType() {
 					return "NEWS";
 				}
-                                //Use default icon
+
 				@Override
 				public InputStream getIconStream() {
 					// TODO Auto-generated method stub
@@ -115,16 +115,14 @@ public class TestProvider implements ITaskProvider {
 	}
 
 	@Override
-	public void performAction(pt.iscte.pidesco.javaeditor.service.JavaEditorServices jes, ITask task) {
-		List<ITask> lst = this.getTasks();
-		//get task to know information
-		for (ITask tk : lst) {
-			if(tk.equals(task)) {
-				System.out.println(tk.getAbsolutePath());
-				jes.openFile(new File(tk.getAbsolutePath()));
-			}
-		}
+	public void performAction(ITask task) {
+		System.out.println("Executing code from provider");
+		
 	}
 
+	@Override
+	public String getProviderName() {
+		return "pa.provider.test";
+	}
 }
 ```
