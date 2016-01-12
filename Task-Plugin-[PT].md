@@ -48,7 +48,7 @@ public class Application implements IApplication {
 
 ## ITask Interface
 
-One task must fulfil the ITask contract.
+Uma tarefa deve cumprir o contrato definido em ITask.
 
 ```Java
 package pa.iscde.tasks.extensibility;
