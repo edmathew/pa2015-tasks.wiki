@@ -72,12 +72,19 @@ import java.util.List;
 
 public interface ITaskProvider {
 	
+	/**
+	 * Return the Provider Name
+	 * 
+	 * @return String (non-null)
+	 */
 	public String getProviderName();
 	
-	public List<ITask> getTasks(); 
-	
-	public void performAction(ITask task);
-	
+	/**
+	 * Get a list of task from the Provider
+	 * 
+	 * @return List<ITask> (non-null)
+	 */
+	public List<ITask> getTasks();
 }
 ```
 
@@ -94,68 +101,63 @@ import pa.iscde.tasks.extensibility.ITaskType;
 
 public class TestProvider implements ITaskProvider {
 
-	private class TaskTest implements ITask {
+    private class TaskTest implements ITask {
 
-		@Override
-		public String getPriority() {
-			return "HIGH";
-		}
+        @Override
+        public String getPriority() {
+            return "HIGH";
+        }
 
-		@Override
-		public ITaskType getType() {
-			return new ITaskType() {
+        @Override
+        public ITaskType getType() {
+            return new ITaskType() {
 
-				@Override
-				public String getType() {
-					return "NEWS";
-				}
+                @Override
+                public String getType() {
+                    return "NEWS";
+                }
 
-				@Override
-				public InputStream getIconStream() {
-					// TODO Auto-generated method stub
-					return null;
-				}
-			};
-		}
+                @Override
+                public InputStream getIconStream() {
+                    // TODO Auto-generated method stub
+                    return null;
+                }
+            };
+        }
 
-		@Override
-		public String getMsg() {
-			return "A task from a provider";
-		}
+        @Override
+        public String getMsg() {
+            return "A task from a provider";
+        }
 
-		@Override
-		public Integer getLineNo() {
-			return 30;
-		}
+        @Override
+        public Integer getLineNo() {
+            return 30;
+        }
 
-		@Override
-		public String getFileName() {
-			return "file";
-		}
+        @Override
+        public String getFileName() {
+            return "file";
+        }
 
-		@Override
-		public String getAbsolutePath() {
-			return "./plugin.xml";
-		}
+        @Override
+        public String getAbsolutePath() {
+            return "./plugin.xml";
+        }
 
-	}
+    }
 
-	@Override
-	public List<ITask> getTasks() {
-		final ArrayList<ITask> tasks = new ArrayList<>();
-		tasks.add(new TaskTest());
-		return tasks;
-	}
+    @Override
+    public List<ITask> getTasks() {
+        final ArrayList<ITask> tasks = new ArrayList<>();
+        tasks.add(new TaskTest());
+        return tasks;
+    }
 
-	@Override
-	public void performAction(ITask task) {
-		System.out.println("Executing code from provider");
-		
-	}
 
-	@Override
-	public String getProviderName() {
-		return "pa.provider.test";
-	}
+    @Override
+    public String getProviderName() {
+        return "pa.provider.test";
+    }
 }
 ```
