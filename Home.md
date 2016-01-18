@@ -33,7 +33,7 @@ Versão Portuguesa
 
 Pontos de Extensão : 
 
-* [Task Types](https://github.com/edmathew/pa2015-tasks/wiki/Extension-Point-:-task.type-%5BPT%5D)
-* [Task Provider](https://github.com/edmathew/pa2015-tasks/wiki/Extension-Point-:-task.provider-%5BPT%5D)
+* [Task Types](https://github.com/edmathew/pa2015-tasks/wiki/Extension-Point-:-task.type)
+* [Task Provider](https://github.com/edmathew/pa2015-tasks/wiki/Extension-Point-:-task.provider)
  
 
