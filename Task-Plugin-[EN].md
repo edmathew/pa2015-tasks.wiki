@@ -84,7 +84,7 @@ public interface ITask {
 
 	/**
 	 * Get the number line where is located the task.
-	 * If the task doesn't is text based, return 0.
+	 * If the task is not text based, return 0.
 	 * @return Integer (not-null)
 	 */
 	public Integer getLineNo();
