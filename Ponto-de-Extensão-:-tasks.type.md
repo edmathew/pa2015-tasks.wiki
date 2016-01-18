@@ -2,6 +2,7 @@
 
 Permite que um componente possa adicionar novos tipos [#TYPE] de tarefas. A [codificação](https://github.com/edmathew/pa2015-tasks/wiki/Task-Plugin-%5BPT%5D#codifica%C3%A7%C3%A3o-task) de uma tarefa não se altera. Também poderá definir o ícone associado ao tipo de tarefa que criou. 
 
+Também deverá definir um método de acção (performAction) que será utilizado quando uma tarefa é seleccionada na taskView.
 
 ***
 
