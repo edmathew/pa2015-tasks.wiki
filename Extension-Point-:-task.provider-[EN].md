@@ -1,7 +1,6 @@
 # tasks.provider
 
-Allow that a component to add directly task. Should work with [tasks.type](https://github.com/edmathew/pa2015-tasks/wiki/Extension-Point-:-task.type-%5BEN%5D#taskstype) to gain more control over the task. The client can also define the action to be perform when a ClickEvent is raise in [PIDESCO](https://github.com/andre-santos-pt/pidesco).
-
+Allow that a component to add directly task. Should work with [tasks.type](https://github.com/edmathew/pa2015-tasks/wiki/Extension-Point-:-task.type-%5BEN%5D#taskstype) to gain more control over the task.  
 ***
 
 ## ITask
@@ -42,7 +41,6 @@ public interface ITaskProvider {
 	
 	public List<ITask> getTasks(); 
 	
-	public void performAction(ITask task);
 	
 }
 ```
@@ -113,11 +111,6 @@ public class TestProvider implements ITaskProvider {
 		return tasks;
 	}
 
-	@Override
-	public void performAction(ITask task) {
-		System.out.println("Executing code from provider");
-		
-	}
 
 	@Override
 	public String getProviderName() {
