@@ -1,7 +1,6 @@
 # tasks.provider
 
-Permite que um componente possa adicionar directamente tarefas. Pode ser conjugado com o [tasks.type](https://github.com/edmathew/pa2015-tasks/wiki/Ponto-de-Extens%C3%A3o-:-tasks.type#taskstype) para conferir mais controlo sobre a tarefa. O cliente pode ainda definir a acção que será efectuada quando é invocado o ClickEvent da tabela TASKS no [PIDESCO](https://github.com/andre-santos-pt/pidesco).
-
+Permite que um componente possa adicionar directamente tarefas. Pode ser conjugado com o [tasks.type](https://github.com/edmathew/pa2015-tasks/wiki/Ponto-de-Extens%C3%A3o-:-tasks.type#taskstype) para conferir mais controlo sobre a tarefa.
 
 ***
 
